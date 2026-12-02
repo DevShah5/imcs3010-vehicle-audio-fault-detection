@@ -1,0 +1,7 @@
+CROSS-DATASET AUDIT — not a new model evaluation.
+Do not select a threshold or model using these already inspected external test labels.
+ROC-AUC < 0.5 is a score-ordering failure: calibrating a threshold alone cannot fix ranking.
+Scores may be incomparable across model variants because their numeric scales differ.
+Quality flags are heuristic, not proof of invalid labels. Use predefined exclusion rules; show exclusions.
+Source manifest fields: path, label, kwerimoto_split, source_dataset, group, original_file, synthetic, vehicle_tag, sha256
+Source vs label cross-tab generated from source_dataset/label; if each class is a different source, results are confounded.

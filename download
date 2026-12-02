@@ -1,0 +1,29 @@
+# Local Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# User-supplied large datasets and regenerable run outputs
+/data/**
+!/data/README.md
+!/data/dataset_manifest.json
+outputs/
+week2_out/
+week3_out/
+week4_out/
+week5_generalization_out/
+feature_cache/
+*.pkl
+*.pickle
+
+# Model files under final_models are intentionally TRACKED for the immediate demo.
+# Avoid committing arbitrary other model dumps.
+*.joblib
+!final_models/*_model.joblib

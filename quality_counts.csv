@@ -1,0 +1,8 @@
+source_partition,quality_flags,n
+calibration,ok,53
+external,ok,47
+external,possible_clipping,10
+external,short_under_1_second,1
+internal_normal_test,ok,53
+original_faults,ok,352
+train,ok,158

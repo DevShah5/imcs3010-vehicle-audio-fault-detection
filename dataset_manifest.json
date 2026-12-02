@@ -1,0 +1,20 @@
+{
+  "source_archive": "data.zip (user-supplied, NOT included with GitHub repository)",
+  "dataset_clip_counts": {
+    "Hugging Face: belt": 59,
+    "Hugging Face: misfire": 111,
+    "Hugging Face: normal": 83,
+    "Hugging Face: tappet": 68,
+    "Kaggle: bad_ignition": 62,
+    "Kaggle: dead_battery": 57,
+    "Kaggle: low_oil": 107,
+    "Kaggle: normal_brakes": 77,
+    "Kaggle: normal_engine_idle": 264,
+    "Kaggle: normal_engine_startup": 61,
+    "Kaggle: power_steering": 129,
+    "Kaggle: serpentine_belt": 116,
+    "Kaggle: worn_out_brakes": 76,
+    "PetrolClean unlabeled": 137
+  },
+  "note": "Counts describe source ZIP and are not training / test split counts. Dataset labels may lack independent mechanical verification."
+}
